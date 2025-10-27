@@ -1,0 +1,52 @@
+{
+  "term": "Spring",
+  "year": "2007",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Social Science",
+      "Political Science"
+    ],
+    [
+      "Social Science",
+      "Anthropology",
+      "Ethnography"
+    ],
+    [
+      "Social Science",
+      "Anthropology",
+      "Social Anthropology"
+    ]
+  ],
+  "legacy_uid": "f0cccee8-0786-3e7a-a239-8e2fedb2f66b",
+  "instructors": {
+    "content": [
+      "2f4d647a-04d4-7c45-5584-0ef1bccabb28"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "d11b6524-d59e-150c-d946-429403482663",
+    "website": "17-506-ethnic-politics-ii-spring-2007"
+  },
+  "course_title": "Ethnic Politics II",
+  "course_description": "This course is designed mainly for political science graduate students conducting or considering conducting research on identity politics. While {{% resource_link \"27f68426-f568-4411-86e4-e246f00cec5f\" \"17.504 Ethnic Politics I\" %}} is designed as a primarily theoretical course, Ethnic Politics II switches the focus to methods. It aims to familiarize the student with the current conventional approaches as well as major challenges to them. The course discusses definition and measurement issues as well as briefly addressing survey techniques and modeling.",
+  "department_numbers": [
+    "17"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "17.506",
+  "course_image_thumbnail": {
+    "content": "e78a8331-b2f1-840e-c71d-16747d4cb03c",
+    "website": "17-506-ethnic-politics-ii-spring-2007"
+  },
+  "learning_resource_types": [
+    "Written Assignments"
+  ],
+  "site_uid": "88a50499-ee3f-4447-a379-cf288ad0e205",
+  "site_short_id": "17.506-spring-2007",
+  "site_url_path": "courses/17-506-ethnic-politics-ii-spring-2007",
+  "title": "Course Metadata"
+}
